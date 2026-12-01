@@ -1,0 +1,15 @@
+Step #1
+
+Work in Bengali or in your usual way.
+Get your desired output.
+
+Step #2
+
+Create a Project.
+Add Instructions.
+Translate the output.
+
+Step #3
+
+Use the translated output in PGP / Software / Browser App, etc.
+Create a new chat and use the prompt generated with PGP / Software / Browser App, etc.
